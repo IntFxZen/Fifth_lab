@@ -1,5 +1,7 @@
 # Сеть / 05
 
+## Блохин Илья, 3824Б1ПР3
+
 Приложение для определения пропускной способности телекоммуникационной сети на **Kotlin Multiplatform + Compose Multiplatform**.
 Поддерживаются Desktop (macOS, Windows, Linux), Android, iOS и Web (WebAssembly).
 Модель, алгоритм и интерфейс общие для всех платформ; работа с файлами реализована через `expect` / `actual`.
