@@ -1,0 +1,22 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+.DS_Store
+node_modules/
+.local/
+iosApp/build/
+.vscode/
+*.iml
+*.xcuserstate
+xcuserdata/
+
+# Reports and local exports
+/report/
+/output/
+/tmp/
+/docs/report/
+/docs/screenshots/
+/docs/REPORT.md
+/*-report.zip

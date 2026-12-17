@@ -1,0 +1,147 @@
+{
+  "name": "Учебная сеть",
+  "nodes": [
+    {
+      "id": 1,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.1,
+      "y": 0.14
+    },
+    {
+      "id": 2,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.9,
+      "y": 0.14
+    },
+    {
+      "id": 3,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.9,
+      "y": 0.86
+    },
+    {
+      "id": 4,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.1,
+      "y": 0.86
+    },
+    {
+      "id": 5,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.33,
+      "y": 0.37
+    },
+    {
+      "id": 6,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.67,
+      "y": 0.37
+    },
+    {
+      "id": 7,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.67,
+      "y": 0.63
+    },
+    {
+      "id": 8,
+      "capacity": 300,
+      "load": 30,
+      "x": 0.33,
+      "y": 0.63
+    }
+  ],
+  "links": [
+    {
+      "id": 1,
+      "from": 1,
+      "to": 2,
+      "capacity": 100,
+      "load": 20
+    },
+    {
+      "id": 2,
+      "from": 2,
+      "to": 3,
+      "capacity": 80,
+      "load": 20
+    },
+    {
+      "id": 3,
+      "from": 3,
+      "to": 4,
+      "capacity": 100,
+      "load": 30
+    },
+    {
+      "id": 4,
+      "from": 4,
+      "to": 1,
+      "capacity": 120,
+      "load": 40
+    },
+    {
+      "id": 5,
+      "from": 5,
+      "to": 6,
+      "capacity": 100,
+      "load": 30
+    },
+    {
+      "id": 6,
+      "from": 6,
+      "to": 7,
+      "capacity": 80,
+      "load": 20
+    },
+    {
+      "id": 7,
+      "from": 7,
+      "to": 8,
+      "capacity": 100,
+      "load": 20
+    },
+    {
+      "id": 8,
+      "from": 8,
+      "to": 5,
+      "capacity": 120,
+      "load": 30
+    },
+    {
+      "id": 9,
+      "from": 1,
+      "to": 5,
+      "capacity": 80,
+      "load": 20
+    },
+    {
+      "id": 10,
+      "from": 2,
+      "to": 6,
+      "capacity": 100,
+      "load": 30
+    },
+    {
+      "id": 11,
+      "from": 3,
+      "to": 7,
+      "capacity": 120,
+      "load": 40
+    },
+    {
+      "id": 12,
+      "from": 4,
+      "to": 8,
+      "capacity": 80,
+      "load": 20
+    }
+  ]
+}
